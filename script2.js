@@ -49,9 +49,14 @@ const modal = document.getElementById("modal");
 const closeBtn = document.querySelector(".close");
 const viewButtons = document.querySelectorAll(".view-btn");
 
+const modalText = document.querySelector(".modal-content p");
+
 viewButtons.forEach(button => {
     button.addEventListener("click", () => {
         modal.style.display = "flex";
+
+        modalText.textContent =
+            button.dataset.project;
     });
 });
 
