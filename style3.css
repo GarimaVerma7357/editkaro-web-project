@@ -232,6 +232,7 @@ body {
 #subscribeForm button:hover {
     transform: translateY(-2px);
 }
+
 /* About */
 .about {
     padding: 75px 10%;
@@ -340,8 +341,6 @@ body {
     color: #cbd5e1;
     line-height: 1.6;
 }
-
-
 
 /* Contact */
 .contact {
