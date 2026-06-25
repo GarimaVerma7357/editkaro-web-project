@@ -270,42 +270,6 @@ body {
     line-height:1.7;
 }
 
-/* Stats
-.stats {
-  padding: 60px 8%;
-  display: flex;
-  justify-content: center;
-  gap: 30px;
-  flex-wrap: wrap;
-   margin-top: 50px;
-}
-
-.stat-box {
-  background: #1e293b;
-  padding: 30px;
-  min-width: 220px;
-  border-radius: 15px;
-  text-align: center;
-}
-
-.stat-box h3 {
-  font-size: 2rem;
-  color: #3b82f6;
-}
-
-.stat-card {
-  background: rgba(255,255,255,0.08);
-  padding: 30px;
-  border-radius: 15px;
-  backdrop-filter: blur(10px);
-  transition: 0.3s;
-}
-
-.stat-card:hover {
-  transform: translateY(-10px);
-} */
-
-
 /* Stats Section */
 .stats {
     display: flex;
@@ -528,7 +492,7 @@ footer {
     color:#3b82f6;
 }
 
-/* ================= TEAM PAGE ================= */
+/* TEAM PAGE  */
 
 .team-section{
     padding: 80px 8%;

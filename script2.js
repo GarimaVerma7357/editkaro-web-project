@@ -19,11 +19,8 @@ filterButtons.forEach(button => {
             } else {
                 card.style.display = "none";
             }
-
         });
-
     });
-
 });
 
 // SEARCH FUNCTIONALITY
@@ -39,9 +36,7 @@ searchInput.addEventListener("keyup", () => {
         } else {
             card.style.display = "none";
         }
-
     });
-
 });
 
 // MODAL POPUP
@@ -86,7 +81,6 @@ counters.forEach(counter => {
             counter.innerText = target;
         }
     };
-
     updateCounter();
 });
 
@@ -108,7 +102,7 @@ if (contactForm) {
             await fetch(WEB_APP_URL, {
                 method: "POST",
                 mode: "no-cors",
-                headers: {"Content-Type": "application/json"},
+                headers: { "Content-Type": "application/json" },
                 body: JSON.stringify(data)
             });
 
@@ -125,27 +119,27 @@ if (contactForm) {
 const subscribeForm = document.getElementById("subscribeForm");
 
 if (subscribeForm) {
-  subscribeForm.addEventListener("submit", async function (e) {
-    e.preventDefault();
+    subscribeForm.addEventListener("submit", async function (e) {
+        e.preventDefault();
 
-    const data = {
-      type: "subscribe",
-      email: document.getElementById("subscriberEmail").value
-    };
+        const data = {
+            type: "subscribe",
+            email: document.getElementById("subscriberEmail").value
+        };
 
-    try {
-      const response = await fetch(WEB_APP_URL, {
-        method: "POST",
-        body: JSON.stringify(data),
-        mode: "no-cors"
-      });
+        try {
+            const response = await fetch(WEB_APP_URL, {
+                method: "POST",
+                body: JSON.stringify(data),
+                mode: "no-cors"
+            });
 
-      subscribeForm.reset();
-      alert("Subscribed Successfully!");
+            subscribeForm.reset();
+            alert("Subscribed Successfully!");
 
-    } catch (error) {
-      alert("Something went wrong.");
-      console.error(error);
-    }
-  });
+        } catch (error) {
+            alert("Something went wrong.");
+            console.error(error);
+        }
+    });
 }

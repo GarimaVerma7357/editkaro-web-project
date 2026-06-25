@@ -67,3 +67,6 @@ Editkaro-Portfolio/
 **Garima Verma**
 
 B.Tech CSE Student
+
+## GitHub Repository
+https://github.com/GarimaVerma7357/editkaro-web-project
